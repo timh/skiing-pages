@@ -13065,6 +13065,7 @@
       "kind": "chair_lift",
       "seats": 2,
       "capacity_per_hour": 1200,
+      "ride_s": 228.0,
       "points": [
         {
           "easting": 619348.8914793186,
@@ -13114,6 +13115,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2400,
+      "ride_s": 360.0,
       "points": [
         {
           "easting": 619411.8718336688,
@@ -13267,6 +13269,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2370,
+      "ride_s": 174.0,
       "points": [
         {
           "easting": 619709.6656781103,
@@ -13370,6 +13373,7 @@
       "kind": "chair_lift",
       "seats": 3,
       "capacity_per_hour": 1800,
+      "ride_s": 294.0,
       "points": [
         {
           "easting": 619646.0504377744,
@@ -13439,6 +13443,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2400,
+      "ride_s": 234.0,
       "points": [
         {
           "easting": 619781.9263615358,
@@ -13523,6 +13528,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2400,
+      "ride_s": 240.0,
       "points": [
         {
           "easting": 620127.8496563116,
@@ -13607,6 +13613,7 @@
       "kind": "chair_lift",
       "seats": 2,
       "capacity_per_hour": 1340,
+      "ride_s": 234.0,
       "points": [
         {
           "easting": 619452.2562162987,
@@ -13666,6 +13673,7 @@
       "kind": "chair_lift",
       "seats": 2,
       "capacity_per_hour": 1200,
+      "ride_s": 318.0,
       "points": [
         {
           "easting": 619909.773103232,
@@ -13735,6 +13743,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1943,
+      "ride_s": 288.0,
       "points": [
         {
           "easting": 619405.8461234159,
@@ -13794,6 +13803,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2400,
+      "ride_s": 234.0,
       "points": [
         {
           "easting": 619452.9310244591,
@@ -13843,6 +13853,7 @@
       "kind": "chair_lift",
       "seats": 2,
       "capacity_per_hour": 1200,
+      "ride_s": 108.0,
       "points": [
         {
           "easting": 618528.9993704108,
@@ -13890,6 +13901,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2000,
+      "ride_s": 246.0,
       "points": [
         {
           "easting": 618638.5941776998,
@@ -14043,6 +14055,7 @@
       "kind": "chair_lift",
       "seats": 3,
       "capacity_per_hour": 1800,
+      "ride_s": 204.0,
       "points": [
         {
           "easting": 619963.3208277515,
@@ -14299,6 +14312,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2300,
+      "ride_s": 366.0,
       "points": [
         {
           "easting": 620417.8434248264,
@@ -14387,6 +14401,7 @@
       "kind": "chair_lift",
       "seats": 3,
       "capacity_per_hour": 1450,
+      "ride_s": 240.0,
       "points": [
         {
           "easting": 618577.7838657214,
@@ -14439,6 +14454,7 @@
       "osm_way_id": 1293287936,
       "name": "Central Carpet",
       "kind": "magic_carpet",
+      "ride_s": 150.0,
       "points": [
         {
           "easting": 619764.9417927461,
@@ -14471,6 +14487,7 @@
       "kind": "chair_lift",
       "seats": 3,
       "capacity_per_hour": 1356,
+      "ride_s": 420.0,
       "points": [
         {
           "easting": 618191.925650323,

@@ -14280,6 +14280,7 @@
       "name": "Thunderhead Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 360.0,
       "points": [
         {
           "easting": 348558.7101833414,
@@ -14383,6 +14384,7 @@
       "name": "Storm Peak Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 540.0,
       "points": [
         {
           "easting": 349936.5684531762,
@@ -14506,6 +14508,7 @@
       "name": "Steamboat Gondola",
       "kind": "gondola",
       "seats": 8,
+      "ride_s": 540.0,
       "points": [
         {
           "easting": 347092.9557694866,
@@ -14724,6 +14727,7 @@
       "name": "Sundown Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 360.0,
       "points": [
         {
           "easting": 350142.81722769345,
@@ -14846,6 +14850,7 @@
       "name": "Christie Peak Express",
       "kind": "chair_lift",
       "seats": 6,
+      "ride_s": 480.0,
       "points": [
         {
           "easting": 347113.6251036832,
@@ -14969,6 +14974,7 @@
       "name": "Morningside Lift",
       "kind": "chair_lift",
       "seats": 3,
+      "ride_s": 360.0,
       "points": [
         {
           "easting": 352411.2118559814,
@@ -15032,6 +15038,7 @@
       "name": "South Peak",
       "kind": "chair_lift",
       "seats": 3,
+      "ride_s": 240.0,
       "points": [
         {
           "easting": 351003.61246873706,
@@ -15080,6 +15087,7 @@
       "name": "Elkhead Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 360.0,
       "points": [
         {
           "easting": 350089.4591226811,
@@ -15153,6 +15161,7 @@
       "name": "Bar UE",
       "kind": "chair_lift",
       "seats": 2,
+      "ride_s": 540.0,
       "points": [
         {
           "easting": 350670.557294062,
@@ -15261,6 +15270,7 @@
       "name": "Four Points",
       "kind": "chair_lift",
       "seats": 3,
+      "ride_s": 480.0,
       "points": [
         {
           "easting": 350053.89214748796,
@@ -15359,6 +15369,7 @@
       "name": "Pony Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 300.0,
       "points": [
         {
           "easting": 349835.98845694785,
@@ -15467,6 +15478,7 @@
       "name": "Sunshine Express",
       "kind": "chair_lift",
       "seats": 4,
+      "ride_s": 660.0,
       "points": [
         {
           "easting": 351083.36250437435,
@@ -15599,6 +15611,7 @@
       "kind": "gondola",
       "seats": 6,
       "capacity_per_hour": 300,
+      "ride_s": 180.0,
       "points": [
         {
           "easting": 346320.7970267951,

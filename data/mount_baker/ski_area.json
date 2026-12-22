@@ -3577,6 +3577,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2010,
+      "ride_s": 588.0,
       "points": [
         {
           "easting": 598693.9485416163,
@@ -3661,6 +3662,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 2000,
+      "ride_s": 366.0,
       "points": [
         {
           "easting": 598283.4705301559,
@@ -3740,6 +3742,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1800,
+      "ride_s": 462.0,
       "points": [
         {
           "easting": 598173.737697161,
@@ -3824,6 +3827,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1500,
+      "ride_s": 276.0,
       "points": [
         {
           "easting": 597263.3019726455,
@@ -3907,6 +3911,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1400,
+      "ride_s": 402.0,
       "points": [
         {
           "easting": 597324.4642094095,
@@ -3955,6 +3960,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1200,
+      "ride_s": 456.0,
       "points": [
         {
           "easting": 596825.2606282817,
@@ -4060,6 +4066,7 @@
       "kind": "chair_lift",
       "seats": 4,
       "capacity_per_hour": 1800,
+      "ride_s": 588.0,
       "points": [
         {
           "easting": 599128.3108332071,
@@ -4173,6 +4180,7 @@
       "name": "Handle Tow 1",
       "kind": "rope_tow",
       "capacity_per_hour": 540,
+      "ride_s": 138.0,
       "points": [
         {
           "easting": 597048.2493256317,
@@ -4192,6 +4200,7 @@
       "osm_way_id": 1159356294,
       "name": "Handle Tow 2",
       "kind": "rope_tow",
+      "ride_s": 37.2,
       "points": [
         {
           "easting": 598756.7801442418,

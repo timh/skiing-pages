@@ -9,6 +9,14 @@ The files in each resort's directory (e.g. `crystal_mountain/`) are made by `cra
 * License: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. `ski_area.json` is derived from OpenStreetMap's database, and is available under the same license.
 * Accessed 17 December 2026 (Crystal Mountain, but for its buildings), 19 December 2026 (Crystal's buildings and the next seven resorts) and 20 December 2026 (Mt. Baker, Steamboat, Revelstoke and Whistler Blackcomb) and 21 December 2026 (Kicking Horse, Breckenridge and Arapahoe Basin), through the Overpass API.
 
+## Lift speeds and chair counts: Lift Blog
+
+* Files: Crystal Mountain's `ski_area.json` (each lift's `line_mps`, `carriers` and `detachable`)
+* Lift Blog, Crystal Mountain, WA: https://liftblog.com/crystal-mountain-wa/
+* License: none stated (see `TODO.md`)
+* Accessed 22 December 2026.
+* Changes: speeds converted from feet per minute.
+
 ## Tree heights: Meta and World Resources Institute
 
 * Files: `canopy_detail.*`, `canopy_background.*`

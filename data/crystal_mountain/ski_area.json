@@ -7557,6 +7557,9 @@
       "name": "Chinook Express",
       "kind": "chair_lift",
       "seats": 6,
+      "line_mps": 5.0800004,
+      "carriers": 83,
+      "detachable": true,
       "points": [
         {
           "easting": 616058.1846294614,
@@ -7650,6 +7653,9 @@
       "name": "Rainier Express",
       "kind": "chair_lift",
       "seats": 4,
+      "line_mps": 5.0800004,
+      "carriers": 87,
+      "detachable": true,
       "points": [
         {
           "easting": 615059.5132917274,
@@ -7738,6 +7744,9 @@
       "name": "Forest Queen Express",
       "kind": "chair_lift",
       "seats": 6,
+      "line_mps": 5.0800004,
+      "carriers": 96,
+      "detachable": true,
       "points": [
         {
           "easting": 615433.5537370929,
@@ -7839,6 +7848,9 @@
       "name": "Green Valley",
       "kind": "chair_lift",
       "seats": 4,
+      "line_mps": 5.0800004,
+      "carriers": 46,
+      "detachable": true,
       "points": [
         {
           "easting": 614936.6306567186,
@@ -7907,6 +7919,8 @@
       "name": "Quicksilver",
       "kind": "chair_lift",
       "seats": 4,
+      "carriers": 115,
+      "detachable": false,
       "points": [
         {
           "easting": 616035.3841176954,
@@ -7995,6 +8009,9 @@
       "name": "Discovery",
       "kind": "chair_lift",
       "seats": 3,
+      "line_mps": 2.286,
+      "carriers": 65,
+      "detachable": false,
       "points": [
         {
           "easting": 616137.703700379,
@@ -8052,6 +8069,8 @@
       "name": "Gold Hills",
       "kind": "chair_lift",
       "seats": 3,
+      "carriers": 86,
+      "detachable": false,
       "points": [
         {
           "easting": 616173.0766129061,
@@ -8115,6 +8134,9 @@
       "name": "Northway",
       "kind": "chair_lift",
       "seats": 2,
+      "line_mps": 2.794,
+      "carriers": 189,
+      "detachable": false,
       "points": [
         {
           "easting": 615104.7447289003,
@@ -8223,6 +8245,9 @@
       "name": "Mt. Rainier Gondola",
       "kind": "gondola",
       "seats": 8,
+      "ride_s": 720.0,
+      "carriers": 36,
+      "detachable": true,
       "points": [
         {
           "easting": 616084.5967418485,
@@ -8302,6 +8327,9 @@
       "kind": "chair_lift",
       "seats": 2,
       "capacity_per_hour": 875,
+      "line_mps": 2.5908,
+      "carriers": 72,
+      "detachable": false,
       "points": [
         {
           "easting": 614036.6754464736,
@@ -11994,7 +12022,14 @@
     {
       "osm_id": 1491977272,
       "name": "Mountain Commons Lodge",
-      "levels": null,
+      "levels": 2.0,
+      "roof_shape": "skillion",
+      "wall_material": "wood",
+      "wall_color": {
+        "r": 192,
+        "g": 148,
+        "b": 104
+      },
       "open_sided": false,
       "outline": [
         {
