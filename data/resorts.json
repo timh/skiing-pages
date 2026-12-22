@@ -1,0 +1,30 @@
+[
+  {
+    "key": "crystal_mountain",
+    "name": "Crystal Mountain"
+  },
+  {
+    "key": "mount_baker",
+    "name": "Mt. Baker"
+  },
+  {
+    "key": "red_mountain",
+    "name": "Red Mountain"
+  },
+  {
+    "key": "silver_mountain",
+    "name": "Silver Mountain"
+  },
+  {
+    "key": "snoqualmie_pass",
+    "name": "Snoqualmie Pass"
+  },
+  {
+    "key": "steamboat",
+    "name": "Steamboat"
+  },
+  {
+    "key": "stevens_pass",
+    "name": "Stevens Pass"
+  }
+]

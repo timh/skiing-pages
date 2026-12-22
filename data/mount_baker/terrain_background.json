@@ -1,0 +1,19 @@
+{
+  "layout": {
+    "zone": {
+      "number": 10,
+      "letter": "U"
+    },
+    "first_sample": {
+      "easting": 567857.1012716908,
+      "northing": 5382274.864336794
+    },
+    "spacing_m": 30.0,
+    "columns": 2000,
+    "rows": 2000
+  },
+  "encoding": {
+    "lowest_m": 3.9134834,
+    "step_m": 0.050032966
+  }
+}

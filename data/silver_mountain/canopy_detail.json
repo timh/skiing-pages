@@ -1,0 +1,19 @@
+{
+  "layout": {
+    "zone": {
+      "number": 11,
+      "letter": "T"
+    },
+    "first_sample": {
+      "easting": 563139.0313543413,
+      "northing": 5258401.332376316
+    },
+    "spacing_m": 1.0,
+    "columns": 4564,
+    "rows": 8252
+  },
+  "encoding": {
+    "lowest_m": 0.0,
+    "step_m": 0.001
+  }
+}

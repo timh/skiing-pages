@@ -1,0 +1,50 @@
+# Publishes the repository, as it is, on GitHub Pages: the web build that
+# scripts/pages.sh (in the game's repository) put here, with the map data from
+# Git LFS. Pages can't serve LFS files from a branch, so this checks them out
+# and deploys them as an artifact.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer push replaces one still waiting.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Every download of the LFS files counts against the account's LFS
+      # bandwidth, so they're cached, keyed by which files there are.
+      - name: List the LFS files
+        run: git lfs ls-files --long | cut -d ' ' -f 1 | sort > .lfs-files
+      - uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-files') }}
+          restore-keys: lfs-
+      - name: Check out the LFS files
+        run: |
+          git lfs pull
+          rm .lfs-files
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
