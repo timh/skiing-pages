@@ -4700,7 +4700,7 @@
     },
     {
       "osm_way_id": 165660778,
-      "name": "Lower Crossover",
+      "name": "East to Central Crossover",
       "difficulty": "intermediate",
       "points": [
         {
@@ -11698,7 +11698,7 @@
     },
     {
       "osm_way_id": 1314733652,
-      "name": "Milwaukee Ridge",
+      "name": "Creek Run",
       "difficulty": "easy",
       "points": [
         {
@@ -11729,7 +11729,7 @@
     },
     {
       "osm_way_id": 1314733653,
-      "name": "Milwaukee Ridge",
+      "name": "Creek Run",
       "difficulty": "easy",
       "points": [
         {
@@ -11760,7 +11760,7 @@
     },
     {
       "osm_way_id": 1314733654,
-      "name": "Milwaukee Ridge",
+      "name": "Creek Run",
       "difficulty": "easy",
       "points": [
         {
@@ -13026,6 +13026,36 @@
           "northing": 5254693.688244066
         }
       ]
+    },
+    {
+      "osm_way_id": 914241889,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 620388.71618079,
+          "northing": 5249106.577374801
+        },
+        {
+          "easting": 620412.1147852411,
+          "northing": 5249123.588925499
+        }
+      ]
+    },
+    {
+      "osm_way_id": 914241906,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 618979.8937271881,
+          "northing": 5250728.33144057
+        },
+        {
+          "easting": 618970.5155402955,
+          "northing": 5250726.607189877
+        }
+      ]
     }
   ],
   "lifts": [
@@ -13033,6 +13063,8 @@
       "osm_way_id": 26352818,
       "name": "Julie's",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 619348.8914793186,
@@ -13066,12 +13098,22 @@
           "easting": 618934.1986270624,
           "northing": 5253481.915647132
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
       "osm_way_id": 26352830,
       "name": "Pacific Crest",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 619411.8718336688,
@@ -13117,12 +13159,25 @@
           "easting": 618656.7453347727,
           "northing": 5253205.393643198
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "osm_way_id": 26352850,
       "name": "Dodge Ridge",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 619402.9588479106,
@@ -13188,12 +13243,30 @@
           "easting": 618713.6988165163,
           "northing": 5253090.866468834
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
       ]
     },
     {
       "osm_way_id": 26353298,
       "name": "Holiday",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2370,
       "points": [
         {
           "easting": 619709.6656781103,
@@ -13223,12 +13296,21 @@
           "easting": 619323.017690252,
           "northing": 5252103.378686032
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5
       ]
     },
     {
       "osm_way_id": 26353308,
       "name": "Gallery",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1400,
       "points": [
         {
           "easting": 619653.979429044,
@@ -13270,12 +13352,24 @@
           "easting": 619213.4425900643,
           "northing": 5252022.85031299
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
       "osm_way_id": 26353320,
       "name": "Triple 60",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 619646.0504377744,
@@ -13325,12 +13419,26 @@
           "easting": 619021.3485053633,
           "northing": 5251993.881611285
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
       ]
     },
     {
       "osm_way_id": 26353346,
       "name": "Central Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 619781.9263615358,
@@ -13392,12 +13500,29 @@
           "easting": 618856.4029801171,
           "northing": 5251025.683979079
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 26353482,
       "name": "Silver Fir",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 620127.8496563116,
@@ -13459,12 +13584,29 @@
           "easting": 618979.8937271881,
           "northing": 5250728.33144057
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 26353539,
       "name": "Reggie's",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1340,
       "points": [
         {
           "easting": 619452.2562162987,
@@ -13506,12 +13648,24 @@
           "easting": 619793.0019329733,
           "northing": 5251349.943873135
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
       "osm_way_id": 26353568,
       "name": "Easy Street",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 619909.773103232,
@@ -13561,12 +13715,26 @@
           "easting": 619376.0489797001,
           "northing": 5251018.515915133
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
       ]
     },
     {
       "osm_way_id": 26353661,
       "name": "Wildside",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1943,
       "points": [
         {
           "easting": 619405.8461234159,
@@ -13608,12 +13776,24 @@
           "easting": 618911.950040645,
           "northing": 5252572.57291958
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
       "osm_way_id": 26353677,
       "name": "Little Thunder",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 619452.9310244591,
@@ -13647,12 +13827,22 @@
           "easting": 619163.6228787241,
           "northing": 5252967.319305541
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
       "osm_way_id": 31246070,
       "name": "Saint Bernard",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 618528.9993704108,
@@ -13682,12 +13872,24 @@
           "easting": 618322.2014536975,
           "northing": 5255774.075991329
         }
+      ],
+      "towers": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mid_stations": [
+        1
       ]
     },
     {
       "osm_way_id": 31246073,
       "name": "Armstrong Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2000,
       "points": [
         {
           "easting": 618638.5941776998,
@@ -13745,12 +13947,25 @@
           "easting": 618059.3116044578,
           "northing": 5254761.272228135
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12
       ]
     },
     {
       "osm_way_id": 31246074,
       "name": "Edelweiss",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 618029.3315798941,
@@ -13804,12 +14019,30 @@
           "easting": 617415.1563048806,
           "northing": 5255107.060475812
         }
+      ],
+      "towers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mid_stations": [
+        1
       ]
     },
     {
       "osm_way_id": 130202843,
       "name": "Hidden Valley",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 619963.3208277515,
@@ -13863,12 +14096,26 @@
           "easting": 620392.2818346823,
           "northing": 5249011.060462828
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
       "osm_way_id": 130202876,
       "name": "East Peak",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 621036.9108319518,
@@ -13962,6 +14209,28 @@
           "easting": 620412.1147852411,
           "northing": 5249123.588925499
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21
       ]
     },
     {
@@ -14028,6 +14297,8 @@
       "osm_way_id": 395201837,
       "name": "Rampart",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2300,
       "points": [
         {
           "easting": 620417.8434248264,
@@ -14081,6 +14352,18 @@
           "easting": 620213.815079868,
           "northing": 5249339.880545509
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
@@ -14102,6 +14385,8 @@
       "osm_way_id": 1208396232,
       "name": "Sessel",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1450,
       "points": [
         {
           "easting": 618577.7838657214,
@@ -14139,6 +14424,15 @@
           "easting": 618107.0774677315,
           "northing": 5255540.892223195
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
       ]
     },
     {
@@ -14175,6 +14469,8 @@
       "osm_way_id": 1326369682,
       "name": "Internationale",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1356,
       "points": [
         {
           "easting": 618191.925650323,
@@ -14232,6 +14528,20 @@
           "easting": 617219.3234300987,
           "northing": 5255501.952807766
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     }
   ],
@@ -17596,6 +17906,7 @@
       "osm_id": 261139573,
       "name": "Travelers Rest",
       "levels": 2.0,
+      "roof_shape": "gabled",
       "open_sided": false,
       "outline": [
         {
@@ -24204,6 +24515,13 @@
       "osm_id": 434835034,
       "name": null,
       "levels": 3.0,
+      "height_m": 10.0,
+      "roof_color": {
+        "r": 165,
+        "g": 42,
+        "b": 42
+      },
+      "wall_material": "wood",
       "open_sided": false,
       "outline": [
         {
@@ -26578,6 +26896,7 @@
       "osm_id": 885629887,
       "name": "Avalance Control Tower",
       "levels": 1.0,
+      "height_m": 10.0,
       "open_sided": false,
       "outline": [
         {
@@ -26607,6 +26926,7 @@
       "osm_id": 901819212,
       "name": null,
       "levels": null,
+      "height_m": 30.0,
       "open_sided": false,
       "outline": [
         {
@@ -26694,6 +27014,7 @@
       "osm_id": 902718831,
       "name": null,
       "levels": 0.75,
+      "height_m": 2.0,
       "open_sided": false,
       "outline": [
         {
@@ -26752,6 +27073,12 @@
       "osm_id": 902718833,
       "name": null,
       "levels": null,
+      "height_m": 2.0,
+      "roof_color": {
+        "r": 165,
+        "g": 42,
+        "b": 42
+      },
       "open_sided": false,
       "outline": [
         {
@@ -27427,6 +27754,7 @@
       "osm_id": 1119058661,
       "name": null,
       "levels": 3.0,
+      "height_m": 9.0,
       "open_sided": false,
       "outline": [
         {
@@ -37966,6 +38294,78 @@
         }
       ],
       "courtyards": []
+    }
+  ],
+  "gates": [
+    {
+      "osm_node_id": 53026858,
+      "name": null,
+      "pos": {
+        "easting": 618677.9787290848,
+        "northing": 5250248.022452001
+      },
+      "road_heading_deg": -69.984434710614
+    },
+    {
+      "osm_node_id": 1271638958,
+      "name": null,
+      "pos": {
+        "easting": 617135.8137163703,
+        "northing": 5250515.676875977
+      },
+      "road_heading_deg": 156.93823562614995
+    },
+    {
+      "osm_node_id": 1969228635,
+      "name": null,
+      "pos": {
+        "easting": 617469.0143494654,
+        "northing": 5252245.640000286
+      },
+      "road_heading_deg": -99.23186554940541
+    },
+    {
+      "osm_node_id": 3913333648,
+      "name": null,
+      "pos": {
+        "easting": 617622.5875585449,
+        "northing": 5255784.46770012
+      }
+    },
+    {
+      "osm_node_id": 5200269655,
+      "name": null,
+      "pos": {
+        "easting": 618873.0408462773,
+        "northing": 5255811.190196717
+      },
+      "road_heading_deg": -30.83966324427051
+    },
+    {
+      "osm_node_id": 7004087733,
+      "name": null,
+      "pos": {
+        "easting": 621275.8428131292,
+        "northing": 5250013.077703349
+      }
+    },
+    {
+      "osm_node_id": 11092651275,
+      "name": null,
+      "pos": {
+        "easting": 620312.618608416,
+        "northing": 5251204.610005822
+      },
+      "road_heading_deg": 2.076881010509114
+    },
+    {
+      "osm_node_id": 13164267427,
+      "name": null,
+      "pos": {
+        "easting": 617526.3307167272,
+        "northing": 5252244.119240559
+      },
+      "road_heading_deg": -169.3644778521018
     }
   ]
 }

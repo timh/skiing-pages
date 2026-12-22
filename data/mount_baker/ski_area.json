@@ -1854,7 +1854,7 @@
     },
     {
       "osm_way_id": 717014738,
-      "name": null,
+      "name": "Home Run",
       "difficulty": "easy",
       "points": [
         {
@@ -2033,7 +2033,7 @@
     },
     {
       "osm_way_id": 717014739,
-      "name": null,
+      "name": "Home Run",
       "difficulty": "easy",
       "points": [
         {
@@ -3513,6 +3513,7 @@
       "osm_way_id": 147063466,
       "name": "Chair 4",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 598191.1691473481,
@@ -3558,12 +3559,24 @@
           "easting": 597613.5106306059,
           "northing": 5412665.678800154
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "osm_way_id": 147063467,
       "name": "Chair 7",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2010,
       "points": [
         {
           "easting": 598693.9485416163,
@@ -3625,12 +3638,29 @@
           "easting": 598785.7531296397,
           "northing": 5412262.653784738
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 147063469,
       "name": "Chair 5",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2000,
       "points": [
         {
           "easting": 598283.4705301559,
@@ -3688,12 +3718,28 @@
           "easting": 598031.0489792655,
           "northing": 5411669.162752991
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     },
     {
       "osm_way_id": 147063471,
       "name": "Chair 6",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 598173.737697161,
@@ -3755,12 +3801,29 @@
           "easting": 597154.569870845,
           "northing": 5412104.064347477
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 147063473,
       "name": "Chair 2",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1500,
       "points": [
         {
           "easting": 597263.3019726455,
@@ -3822,12 +3885,28 @@
           "easting": 596711.3539134914,
           "northing": 5412473.261613129
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 147063474,
       "name": "Chair 3",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1400,
       "points": [
         {
           "easting": 597324.4642094095,
@@ -3861,12 +3940,21 @@
           "easting": 597606.8212791294,
           "northing": 5412667.25189628
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
       "osm_way_id": 147063475,
       "name": "Chair 1",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 596825.2606282817,
@@ -3944,12 +4032,34 @@
           "easting": 597085.433038628,
           "northing": 5412013.540446665
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "mid_stations": [
+        8
       ]
     },
     {
       "osm_way_id": 147063476,
       "name": "Chair 8",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 599128.3108332071,
@@ -4035,12 +4145,34 @@
           "easting": 597925.1515241438,
           "northing": 5411449.19949525
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
       ]
     },
     {
       "osm_way_id": 1159356289,
       "name": "Handle Tow 1",
       "kind": "rope_tow",
+      "capacity_per_hour": 540,
       "points": [
         {
           "easting": 597048.2493256317,
@@ -4050,6 +4182,10 @@
           "easting": 596916.2897232161,
           "northing": 5412741.57708547
         }
+      ],
+      "towers": [
+        0,
+        1
       ]
     },
     {
@@ -4065,6 +4201,10 @@
           "easting": 598749.1611985628,
           "northing": 5412877.860984156
         }
+      ],
+      "towers": [
+        0,
+        1
       ]
     }
   ],
@@ -5513,6 +5653,26 @@
         }
       ],
       "courtyards": []
+    }
+  ],
+  "gates": [
+    {
+      "osm_node_id": 3997862042,
+      "name": null,
+      "pos": {
+        "easting": 596672.3409906861,
+        "northing": 5412875.634256853
+      },
+      "road_heading_deg": 18.898292004520616
+    },
+    {
+      "osm_node_id": 4320612768,
+      "name": null,
+      "pos": {
+        "easting": 596502.9051526992,
+        "northing": 5411717.851510875
+      },
+      "road_heading_deg": 86.9414552277103
     }
   ]
 }

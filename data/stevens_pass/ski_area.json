@@ -123,7 +123,7 @@
   "runs": [
     {
       "osm_way_id": 103026692,
-      "name": "Hog Wild",
+      "name": "Marmot Meadows",
       "difficulty": "intermediate",
       "points": [
         {
@@ -2812,7 +2812,7 @@
     },
     {
       "osm_way_id": 386647555,
-      "name": null,
+      "name": "Solitude",
       "difficulty": "expert",
       "points": [
         {
@@ -3840,7 +3840,7 @@
     },
     {
       "osm_way_id": 992722425,
-      "name": null,
+      "name": "Brennan's Trail",
       "difficulty": "intermediate",
       "points": [
         {
@@ -4051,7 +4051,7 @@
     },
     {
       "osm_way_id": 992725220,
-      "name": "Hoot 'N Holler",
+      "name": "Hoot'n Holler",
       "difficulty": "intermediate",
       "points": [
         {
@@ -4149,7 +4149,7 @@
     },
     {
       "osm_way_id": 992725222,
-      "name": "Road 76",
+      "name": "76 Road",
       "difficulty": "easy",
       "points": [
         {
@@ -6262,6 +6262,756 @@
           "northing": 5288072.253255434
         }
       ]
+    },
+    {
+      "osm_way_id": 992459099,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 644016.05370208,
+          "northing": 5289094.364755493
+        },
+        {
+          "easting": 644015.5439763968,
+          "northing": 5289082.564547236
+        },
+        {
+          "easting": 644024.9249136032,
+          "northing": 5289074.535005495
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459100,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643817.8425584931,
+          "northing": 5289388.66245302
+        },
+        {
+          "easting": 643794.1040456321,
+          "northing": 5289364.076344897
+        },
+        {
+          "easting": 643793.5256204209,
+          "northing": 5289350.795464215
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459102,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643812.6628495331,
+          "northing": 5289389.735039957
+        },
+        {
+          "easting": 643817.8425584931,
+          "northing": 5289388.66245302
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459105,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 641937.7441054356,
+          "northing": 5288528.7183423815
+        },
+        {
+          "easting": 641942.9866462315,
+          "northing": 5288526.622550251
+        },
+        {
+          "easting": 641950.6678209811,
+          "northing": 5288525.731792691
+        },
+        {
+          "easting": 641966.281022272,
+          "northing": 5288528.415624368
+        },
+        {
+          "easting": 641972.951810068,
+          "northing": 5288531.414469282
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459109,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 644776.7661816953,
+          "northing": 5288231.950990885
+        },
+        {
+          "easting": 644778.9312816974,
+          "northing": 5288215.53571505
+        },
+        {
+          "easting": 644789.091624937,
+          "northing": 5288192.603195729
+        },
+        {
+          "easting": 644797.2561326333,
+          "northing": 5288182.309253986
+        },
+        {
+          "easting": 644797.0439367899,
+          "northing": 5288173.974791172
+        },
+        {
+          "easting": 644795.1507276704,
+          "northing": 5288170.469115807
+        },
+        {
+          "easting": 644743.5827264725,
+          "northing": 5288145.918895259
+        },
+        {
+          "easting": 644738.1130638473,
+          "northing": 5288144.425793848
+        },
+        {
+          "easting": 644730.1560559417,
+          "northing": 5288143.393324435
+        },
+        {
+          "easting": 644722.8756284236,
+          "northing": 5288144.412767197
+        },
+        {
+          "easting": 644715.7219459831,
+          "northing": 5288147.57049195
+        },
+        {
+          "easting": 644711.3302356323,
+          "northing": 5288155.200764407
+        },
+        {
+          "easting": 644710.7847931708,
+          "northing": 5288165.039817933
+        },
+        {
+          "easting": 644712.5175693093,
+          "northing": 5288174.379661162
+        },
+        {
+          "easting": 644723.8842548745,
+          "northing": 5288189.10848027
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459112,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643598.4980874312,
+          "northing": 5288283.365001454
+        },
+        {
+          "easting": 643580.3495411397,
+          "northing": 5288282.1708921185
+        },
+        {
+          "easting": 643579.9464525462,
+          "northing": 5288240.849073565
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459121,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643130.8303646564,
+          "northing": 5289546.43752845
+        },
+        {
+          "easting": 643136.1900640172,
+          "northing": 5289550.217223543
+        },
+        {
+          "easting": 643133.7949968616,
+          "northing": 5289557.608706021
+        },
+        {
+          "easting": 643128.4494936772,
+          "northing": 5289560.2457577735
+        },
+        {
+          "easting": 643109.922233163,
+          "northing": 5289569.396564058
+        },
+        {
+          "easting": 643094.884290543,
+          "northing": 5289583.048245601
+        },
+        {
+          "easting": 643088.810356359,
+          "northing": 5289596.365058436
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459122,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643130.8303646564,
+          "northing": 5289546.43752845
+        },
+        {
+          "easting": 643127.1902929777,
+          "northing": 5289547.137253935
+        },
+        {
+          "easting": 643111.3277300342,
+          "northing": 5289552.862041172
+        },
+        {
+          "easting": 643104.4606136268,
+          "northing": 5289553.938099402
+        },
+        {
+          "easting": 643101.9235609339,
+          "northing": 5289553.708708437
+        },
+        {
+          "easting": 643100.6265470234,
+          "northing": 5289552.164356498
+        },
+        {
+          "easting": 643099.7250394345,
+          "northing": 5289544.925065297
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459123,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 642648.7610968438,
+          "northing": 5288706.140155842
+        },
+        {
+          "easting": 642645.5408051994,
+          "northing": 5288699.511184559
+        },
+        {
+          "easting": 642642.296343161,
+          "northing": 5288693.559954058
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459126,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 642990.66266331,
+          "northing": 5289646.076645174
+        },
+        {
+          "easting": 642999.1177681806,
+          "northing": 5289652.078728628
+        },
+        {
+          "easting": 643001.5152611895,
+          "northing": 5289647.623006977
+        },
+        {
+          "easting": 643004.8363597698,
+          "northing": 5289641.299611636
+        },
+        {
+          "easting": 643009.5185335127,
+          "northing": 5289631.184404055
+        },
+        {
+          "easting": 643013.3553622141,
+          "northing": 5289622.805359309
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459127,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643066.7810226164,
+          "northing": 5289573.258688119
+        },
+        {
+          "easting": 643079.62073599,
+          "northing": 5289598.551482601
+        },
+        {
+          "easting": 643066.5194514185,
+          "northing": 5289604.544658006
+        },
+        {
+          "easting": 643064.0217232653,
+          "northing": 5289603.938163564
+        },
+        {
+          "easting": 643059.4623793216,
+          "northing": 5289594.773825112
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459128,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643022.382973735,
+          "northing": 5289592.202574602
+        },
+        {
+          "easting": 643042.619362645,
+          "northing": 5289608.025269369
+        },
+        {
+          "easting": 643051.7736308309,
+          "northing": 5289615.178936615
+        },
+        {
+          "easting": 643077.9140142122,
+          "northing": 5289621.828580928
+        },
+        {
+          "easting": 643090.4704761362,
+          "northing": 5289609.338877851
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459129,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643022.382973735,
+          "northing": 5289592.202574602
+        },
+        {
+          "easting": 642998.7578622465,
+          "northing": 5289614.650186769
+        },
+        {
+          "easting": 642994.6865245294,
+          "northing": 5289613.982689896
+        },
+        {
+          "easting": 642987.186510982,
+          "northing": 5289606.658607441
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459133,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 641892.5267908119,
+          "northing": 5288516.29217942
+        },
+        {
+          "easting": 641889.8394593338,
+          "northing": 5288505.929216899
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459134,
+      "name": "Skyline",
+      "difficulty": "intermediate",
+      "points": [
+        {
+          "easting": 641908.7591271743,
+          "northing": 5288509.305348909
+        },
+        {
+          "easting": 641925.2478759759,
+          "northing": 5288520.3617079165
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459135,
+      "name": "Skyline",
+      "difficulty": "intermediate",
+      "points": [
+        {
+          "easting": 641889.8394593338,
+          "northing": 5288505.929216899
+        },
+        {
+          "easting": 641895.3580298375,
+          "northing": 5288505.430311504
+        },
+        {
+          "easting": 641903.9908289101,
+          "northing": 5288506.119581415
+        },
+        {
+          "easting": 641908.7591271743,
+          "northing": 5288509.305348909
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992459136,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 641896.2091986809,
+          "northing": 5288521.241726967
+        },
+        {
+          "easting": 641892.5267908119,
+          "northing": 5288516.29217942
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992696975,
+      "name": "Skyline",
+      "difficulty": "intermediate",
+      "points": [
+        {
+          "easting": 641925.2478759759,
+          "northing": 5288520.3617079165
+        },
+        {
+          "easting": 641937.7441054356,
+          "northing": 5288528.7183423815
+        }
+      ]
+    },
+    {
+      "osm_way_id": 992696976,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 641972.951810068,
+          "northing": 5288531.414469282
+        },
+        {
+          "easting": 641989.1596445566,
+          "northing": 5288537.0819924185
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043176,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643090.4704761362,
+          "northing": 5289609.338877851
+        },
+        {
+          "easting": 643096.147956357,
+          "northing": 5289609.356606415
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043182,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643187.3426712896,
+          "northing": 5289525.36923056
+        },
+        {
+          "easting": 643197.1107288308,
+          "northing": 5289525.88835496
+        },
+        {
+          "easting": 643203.6204508303,
+          "northing": 5289526.226976364
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043185,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643190.4702427874,
+          "northing": 5289556.37190999
+        },
+        {
+          "easting": 643183.1054605067,
+          "northing": 5289555.122574526
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043186,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643088.810356359,
+          "northing": 5289596.365058436
+        },
+        {
+          "easting": 643090.4704761362,
+          "northing": 5289609.338877851
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043187,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643235.8284343146,
+          "northing": 5289617.352175105
+        },
+        {
+          "easting": 643213.9241030249,
+          "northing": 5289629.310534369
+        },
+        {
+          "easting": 643188.9004876764,
+          "northing": 5289636.677141675
+        },
+        {
+          "easting": 643181.01992171,
+          "northing": 5289640.830645751
+        },
+        {
+          "easting": 643168.3956034341,
+          "northing": 5289648.770292923
+        },
+        {
+          "easting": 643160.1136673792,
+          "northing": 5289653.992584231
+        },
+        {
+          "easting": 643147.864025918,
+          "northing": 5289657.693576811
+        },
+        {
+          "easting": 643142.5645872243,
+          "northing": 5289656.339571586
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043190,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643156.2926799534,
+          "northing": 5289646.525543954
+        },
+        {
+          "easting": 643168.3956034341,
+          "northing": 5289648.770292923
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043191,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643157.6167269349,
+          "northing": 5289643.933836054
+        },
+        {
+          "easting": 643168.3956034341,
+          "northing": 5289648.770292923
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043192,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643090.4704761362,
+          "northing": 5289609.338877851
+        },
+        {
+          "easting": 643094.7284095304,
+          "northing": 5289612.779991447
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043195,
+      "name": "Grace Lakes Cat Track",
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 642740.3187673239,
+          "northing": 5289628.712873507
+        },
+        {
+          "easting": 642738.4831471015,
+          "northing": 5289624.364172996
+        },
+        {
+          "easting": 642728.8570832952,
+          "northing": 5289610.460545034
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350043196,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643042.619362645,
+          "northing": 5289608.025269369
+        },
+        {
+          "easting": 643030.4590983281,
+          "northing": 5289610.839093324
+        },
+        {
+          "easting": 643019.5312798702,
+          "northing": 5289617.208450668
+        },
+        {
+          "easting": 643013.3553622141,
+          "northing": 5289622.805359309
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350600810,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643235.8284343146,
+          "northing": 5289617.352175105
+        },
+        {
+          "easting": 643236.3798887117,
+          "northing": 5289603.220797858
+        },
+        {
+          "easting": 643245.1547439719,
+          "northing": 5289595.052787363
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350600815,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643178.5499149316,
+          "northing": 5289626.035315636
+        },
+        {
+          "easting": 643181.0733078154,
+          "northing": 5289613.142481414
+        },
+        {
+          "easting": 643181.3139962035,
+          "northing": 5289585.15869419
+        },
+        {
+          "easting": 643179.9735591303,
+          "northing": 5289572.915548871
+        },
+        {
+          "easting": 643133.7949968616,
+          "northing": 5289557.608706021
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350600816,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643190.4702427874,
+          "northing": 5289556.37190999
+        },
+        {
+          "easting": 643179.9735591303,
+          "northing": 5289572.915548871
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1350600831,
+      "name": null,
+      "difficulty": null,
+      "points": [
+        {
+          "easting": 643145.7179625301,
+          "northing": 5288497.252596433
+        },
+        {
+          "easting": 643169.6189547309,
+          "northing": 5288489.057244117
+        },
+        {
+          "easting": 643186.0936290768,
+          "northing": 5288498.471140465
+        }
+      ]
+    },
+    {
+      "osm_way_id": 1351156006,
+      "name": null,
+      "difficulty": "easy",
+      "points": [
+        {
+          "easting": 643088.810356359,
+          "northing": 5289596.365058436
+        },
+        {
+          "easting": 643077.3767375875,
+          "northing": 5289571.5406134
+        },
+        {
+          "easting": 643066.7810226164,
+          "northing": 5289573.258688119
+        }
+      ]
     }
   ],
   "lifts": [
@@ -6269,6 +7019,8 @@
       "osm_way_id": 6363087,
       "name": "7th Heaven",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 900,
       "points": [
         {
           "easting": 641989.1596445566,
@@ -6290,12 +7042,19 @@
           "easting": 642162.1438608142,
           "northing": 5288433.307227941
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3
       ]
     },
     {
       "osm_way_id": 6389411,
       "name": "Tye Mill",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 643186.0936290768,
@@ -6337,12 +7096,24 @@
           "easting": 643570.6701192838,
           "northing": 5288247.65871181
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
       "osm_way_id": 6432372,
       "name": "Hogsback Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2800,
       "points": [
         {
           "easting": 643059.4623793216,
@@ -6400,12 +7171,28 @@
           "easting": 642648.7610968438,
           "northing": 5288706.140155842
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     },
     {
       "osm_way_id": 6518841,
       "name": "Brooks Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 642990.66266331,
@@ -6483,12 +7270,33 @@
           "easting": 641935.8250059448,
           "northing": 5288931.009538512
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
       ]
     },
     {
       "osm_way_id": 6521234,
       "name": "Skyline Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 642987.186510982,
@@ -6570,12 +7378,34 @@
           "easting": 641896.2091986809,
           "northing": 5288521.241726967
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
       ]
     },
     {
       "osm_way_id": 26982638,
       "name": "Daisy",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 643099.7250394345,
@@ -6617,12 +7447,24 @@
           "easting": 643074.7857396569,
           "northing": 5288950.899611185
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
       "osm_way_id": 26982784,
       "name": "Kehr's Chair",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 643245.1547439719,
@@ -6668,12 +7510,25 @@
           "easting": 643812.6628495331,
           "northing": 5289389.735039957
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "osm_way_id": 26982800,
       "name": "Double Diamond",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 643793.5256204209,
@@ -6699,12 +7554,20 @@
           "easting": 644016.05370208,
           "northing": 5289094.364755493
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "osm_way_id": 26982809,
       "name": "Southern Cross",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 644789.3782752828,
@@ -6774,12 +7637,30 @@
           "easting": 644024.9249136032,
           "northing": 5289074.535005495
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
       ]
     },
     {
       "osm_way_id": 26982833,
       "name": "Jupiter Express",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 644738.2821369189,
@@ -6853,6 +7734,23 @@
           "easting": 643598.4980874312,
           "northing": 5288283.365001454
         }
+      ],
+      "towers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
@@ -8944,5 +9842,6 @@
       ],
       "courtyards": []
     }
-  ]
+  ],
+  "gates": []
 }

@@ -14201,6 +14201,7 @@
       "osm_way_id": 17136815,
       "name": "Burgess Creek",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 349929.4163873871,
@@ -14258,12 +14259,27 @@
           "easting": 350020.3602656899,
           "northing": 4479409.527606935
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
       ]
     },
     {
       "osm_way_id": 17136817,
       "name": "Thunderhead Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 348558.7101833414,
@@ -14341,12 +14357,32 @@
           "easting": 349626.54236506217,
           "northing": 4479641.975690875
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
       ]
     },
     {
       "osm_way_id": 17137132,
       "name": "Storm Peak Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 349936.5684531762,
@@ -14440,12 +14476,36 @@
           "easting": 351622.02844848443,
           "northing": 4479429.437242466
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
       ]
     },
     {
       "osm_way_id": 17138113,
       "name": "Steamboat Gondola",
       "kind": "gondola",
+      "seats": 8,
       "points": [
         {
           "easting": 347092.9557694866,
@@ -14571,12 +14631,43 @@
           "easting": 349581.23080437107,
           "northing": 4479583.595274294
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
       ]
     },
     {
       "osm_way_id": 17138114,
       "name": "Bashor",
       "kind": "chair_lift",
+      "seats": 2,
       "points": [
         {
           "easting": 348379.7530063504,
@@ -14614,12 +14705,25 @@
           "easting": 348355.2136156691,
           "northing": 4480113.302106321
         }
+      ],
+      "towers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mid_stations": [
+        1
       ]
     },
     {
       "osm_way_id": 17139208,
       "name": "Sundown Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 350142.81722769345,
@@ -14713,12 +14817,35 @@
           "easting": 351685.86720621376,
           "northing": 4479039.838826279
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21
       ]
     },
     {
       "osm_way_id": 51722270,
       "name": "Christie Peak Express",
       "kind": "chair_lift",
+      "seats": 6,
       "points": [
         {
           "easting": 347113.6251036832,
@@ -14812,12 +14939,36 @@
           "easting": 348356.0709325342,
           "northing": 4479842.437030967
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21
+      ],
+      "mid_stations": [
+        7
       ]
     },
     {
       "osm_way_id": 51722274,
       "name": "Morningside Lift",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 352411.2118559814,
@@ -14863,12 +15014,24 @@
           "easting": 352110.40388259897,
           "northing": 4479732.5023720255
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "osm_way_id": 51722275,
       "name": "South Peak",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 351003.61246873706,
@@ -14902,12 +15065,21 @@
           "easting": 350690.9405390329,
           "northing": 4477787.355593722
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
       ]
     },
     {
       "osm_way_id": 51722277,
       "name": "Elkhead Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 350089.4591226811,
@@ -14961,12 +15133,26 @@
           "easting": 350046.8414197403,
           "northing": 4479333.9260142995
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
       "osm_way_id": 51722278,
       "name": "Bar UE",
       "kind": "chair_lift",
+      "seats": 2,
       "points": [
         {
           "easting": 350670.557294062,
@@ -15048,12 +15234,33 @@
           "easting": 351686.6339502586,
           "northing": 4479451.088953533
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
       ]
     },
     {
       "osm_way_id": 51722279,
       "name": "Four Points",
       "kind": "chair_lift",
+      "seats": 3,
       "points": [
         {
           "easting": 350053.89214748796,
@@ -15127,12 +15334,31 @@
           "easting": 351086.286000022,
           "northing": 4479716.393092789
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
       "osm_way_id": 51722357,
       "name": "Pony Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 349835.98845694785,
@@ -15202,6 +15428,23 @@
           "easting": 351273.7058531047,
           "northing": 4480861.758261419
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
       ]
     },
     {
@@ -15223,6 +15466,7 @@
       "osm_way_id": 144863542,
       "name": "Sunshine Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 351083.36250437435,
@@ -15324,12 +15568,37 @@
           "easting": 351749.9278548114,
           "northing": 4479013.68359776
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
       ]
     },
     {
       "osm_way_id": 237694598,
       "name": "Wildhorse Gondola",
       "kind": "gondola",
+      "seats": 6,
+      "capacity_per_hour": 300,
       "points": [
         {
           "easting": 346320.7970267951,
@@ -15375,12 +15644,24 @@
           "easting": 346910.14416070713,
           "northing": 4480026.536370476
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ]
     },
     {
       "osm_way_id": 902033306,
       "name": "Mahogany Ridge Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 349600.38493771845,
@@ -15396,6 +15677,7 @@
       "osm_way_id": 1125350036,
       "name": "Greenhorn Ranch Express",
       "kind": "chair_lift",
+      "seats": 4,
       "points": [
         {
           "easting": 348564.85402483464,
@@ -15421,12 +15703,19 @@
           "easting": 348821.9345526082,
           "northing": 4480457.896878158
         }
+      ],
+      "towers": [
+        1,
+        3,
+        4
       ]
     },
     {
       "osm_way_id": 1208385225,
       "name": "Wild Blue Gondola II",
       "kind": "gondola",
+      "seats": 10,
+      "capacity_per_hour": 3200,
       "points": [
         {
           "easting": 348408.53410485096,
@@ -15520,12 +15809,37 @@
           "easting": 351732.0187202602,
           "northing": 4479076.237727259
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
       ]
     },
     {
       "osm_way_id": 1519954196,
       "name": "Wild Blue Gondola I",
       "kind": "gondola",
+      "seats": 10,
+      "capacity_per_hour": 3200,
       "points": [
         {
           "easting": 347109.26980061375,
@@ -15567,6 +15881,16 @@
           "easting": 348408.53410485096,
           "northing": 4480592.660524049
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -89196,6 +89520,7 @@
       "osm_id": 237694557,
       "name": null,
       "levels": 3.0,
+      "roof_levels": 1.0,
       "open_sided": false,
       "outline": [
         {
@@ -163468,6 +163793,7 @@
       "osm_id": 840714078,
       "name": null,
       "levels": 2.0,
+      "height_m": 15.0,
       "open_sided": false,
       "outline": [
         {
@@ -166011,6 +166337,8 @@
       "osm_id": 1234661494,
       "name": "Four Points Lodge",
       "levels": 2.0,
+      "roof_shape": "gabled",
+      "wall_material": "timber_framing",
       "open_sided": false,
       "outline": [
         {
@@ -170490,6 +170818,7 @@
       "osm_id": 1506069582,
       "name": "Arnold Barn",
       "levels": null,
+      "wall_material": "wood",
       "open_sided": false,
       "outline": [
         {
@@ -171757,6 +172086,80 @@
         }
       ],
       "courtyards": []
+    }
+  ],
+  "gates": [
+    {
+      "osm_node_id": 178044413,
+      "name": null,
+      "pos": {
+        "easting": 346646.7998845764,
+        "northing": 4483569.144691902
+      },
+      "road_heading_deg": -149.58415075205696
+    },
+    {
+      "osm_node_id": 5892049055,
+      "name": null,
+      "pos": {
+        "easting": 346767.1197115929,
+        "northing": 4476182.607922257
+      },
+      "road_heading_deg": -98.96835736539484
+    },
+    {
+      "osm_node_id": 9170507684,
+      "name": null,
+      "pos": {
+        "easting": 346056.78595361067,
+        "northing": 4479627.495304247
+      },
+      "road_heading_deg": 88.16590973704514
+    },
+    {
+      "osm_node_id": 9170508063,
+      "name": null,
+      "pos": {
+        "easting": 346145.11415559,
+        "northing": 4478857.047734165
+      },
+      "road_heading_deg": 71.5103194331901
+    },
+    {
+      "osm_node_id": 11900312682,
+      "name": null,
+      "pos": {
+        "easting": 346928.0761989426,
+        "northing": 4480534.531771929
+      },
+      "road_heading_deg": 167.6358517641324
+    },
+    {
+      "osm_node_id": 11902502674,
+      "name": null,
+      "pos": {
+        "easting": 347801.2009698879,
+        "northing": 4476858.158259383
+      },
+      "road_heading_deg": 95.9090523703238
+    },
+    {
+      "osm_node_id": 11902502675,
+      "name": null,
+      "pos": {
+        "easting": 348332.5798679051,
+        "northing": 4482897.6727547515
+      },
+      "road_heading_deg": -53.518328722865995
+    },
+    {
+      "osm_node_id": 11902504208,
+      "name": null,
+      "pos": {
+        "easting": 347694.2271169637,
+        "northing": 4482591.200103605
+      },
+      "road_heading_deg": 146.45990606085724
     }
   ]
 }

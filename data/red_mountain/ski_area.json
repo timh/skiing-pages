@@ -7691,6 +7691,8 @@
       "osm_way_id": 101303222,
       "name": "Red Chair",
       "kind": "chair_lift",
+      "seats": 2,
+      "capacity_per_hour": 600,
       "points": [
         {
           "easting": 440225.8357072646,
@@ -7752,12 +7754,29 @@
           "easting": 440075.3057805334,
           "northing": 5438004.528362038
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     },
     {
       "osm_way_id": 101303223,
       "name": "Paradise Chair",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1600,
       "points": [
         {
           "easting": 437427.3048097041,
@@ -7811,12 +7830,27 @@
           "easting": 437390.37847536977,
           "northing": 5439119.719649954
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
       "osm_way_id": 101303226,
       "name": "Silverlode Chair",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 2400,
       "points": [
         {
           "easting": 440141.96614282974,
@@ -7890,12 +7924,32 @@
           "easting": 439085.1355339205,
           "northing": 5439678.186597203
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
       ]
     },
     {
       "osm_way_id": 101303243,
       "name": "Motherlode Chair",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 439343.2196540918,
@@ -7989,12 +8043,37 @@
           "easting": 437619.66193435487,
           "northing": 5439178.645356772
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
       ]
     },
     {
       "osm_way_id": 101303249,
       "name": "T-Bar",
       "kind": "t_bar",
+      "seats": 2,
+      "capacity_per_hour": 1090,
       "points": [
         {
           "easting": 440091.99789689295,
@@ -8010,6 +8089,7 @@
       "osm_way_id": 258636368,
       "name": null,
       "kind": "magic_carpet",
+      "capacity_per_hour": 1200,
       "points": [
         {
           "easting": 440158.46052322997,
@@ -8025,6 +8105,8 @@
       "osm_way_id": 277944989,
       "name": "Grey Mountain Chair",
       "kind": "chair_lift",
+      "seats": 4,
+      "capacity_per_hour": 1800,
       "points": [
         {
           "easting": 438574.5214974536,
@@ -8106,12 +8188,34 @@
           "easting": 436985.7843099674,
           "northing": 5440886.938857405
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
       ]
     },
     {
       "osm_way_id": 770744308,
       "name": "Topping Creek",
       "kind": "chair_lift",
+      "seats": 3,
+      "capacity_per_hour": 1400,
       "points": [
         {
           "easting": 439382.6372020691,
@@ -8173,6 +8277,21 @@
           "easting": 438539.88266531285,
           "northing": 5441069.38075389
         }
+      ],
+      "towers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ]
     }
   ],
@@ -20030,6 +20149,8 @@
       "osm_id": 266759665,
       "name": null,
       "levels": 1.0,
+      "roof_levels": 1.0,
+      "roof_shape": "gabled",
       "open_sided": false,
       "outline": [
         {
@@ -22659,6 +22780,7 @@
       "osm_id": 953628853,
       "name": null,
       "levels": 2.0,
+      "roof_shape": "gabled",
       "open_sided": false,
       "outline": [
         {
@@ -25359,6 +25481,44 @@
         }
       ],
       "courtyards": []
+    }
+  ],
+  "gates": [
+    {
+      "osm_node_id": 2751384012,
+      "name": null,
+      "pos": {
+        "easting": 441243.5138602471,
+        "northing": 5437437.447117734
+      },
+      "road_heading_deg": -20.777068915909645
+    },
+    {
+      "osm_node_id": 2752481976,
+      "name": null,
+      "pos": {
+        "easting": 440151.41074276983,
+        "northing": 5439260.12241935
+      },
+      "road_heading_deg": -97.44970796603056
+    },
+    {
+      "osm_node_id": 3261340108,
+      "name": null,
+      "pos": {
+        "easting": 441395.1645171175,
+        "northing": 5437113.757304871
+      },
+      "road_heading_deg": -48.41512946635538
+    },
+    {
+      "osm_node_id": 10865477147,
+      "name": null,
+      "pos": {
+        "easting": 441410.99766023544,
+        "northing": 5437107.641703867
+      },
+      "road_heading_deg": 55.383778863488054
     }
   ]
 }
