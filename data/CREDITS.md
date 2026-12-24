@@ -7,7 +7,7 @@ The files in each resort's directory (e.g. `crystal_mountain/`) are made by `cra
 * Files: `ski_area.json`
 * © OpenStreetMap contributors: https://www.openstreetmap.org/copyright
 * License: Open Database License (ODbL) 1.0, https://opendatacommons.org/licenses/odbl/1-0/. `ski_area.json` is derived from OpenStreetMap's database, and is available under the same license.
-* Accessed 17 December 2026 (Crystal Mountain, but for its buildings), 19 December 2026 (Crystal's buildings and the next seven resorts) and 20 December 2026 (Mt. Baker, Steamboat, Revelstoke and Whistler Blackcomb) and 21 December 2026 (Kicking Horse, Breckenridge and Arapahoe Basin), through the Overpass API.
+* Accessed 17 December 2026 (Crystal Mountain, but for its buildings), 19 December 2026 (Crystal's buildings and the next seven resorts) and 20 December 2026 (Mt. Baker, Steamboat, Revelstoke and Whistler Blackcomb) and 21 December 2026 (Kicking Horse, Breckenridge and Arapahoe Basin) and 23 December 2026 (Zermatt, Grands Montets and Gemsstock), through the Overpass API.
 
 ## Lift speeds and chair counts: Lift Blog
 
@@ -20,13 +20,13 @@ The files in each resort's directory (e.g. `crystal_mountain/`) are made by `cra
 ## Tree heights: Meta and World Resources Institute
 
 * Files: `canopy_detail.*`, `canopy_background.*`
-* Meta and World Resources Institute (WRI), 2024. High Resolution Canopy Height Maps (CHM). Source imagery for CHM © 2016 Maxar. Accessed 18 to 21 December 2026 from https://registry.opendata.aws/dataforgood-fb-forests/.
+* Meta and World Resources Institute (WRI), 2024. High Resolution Canopy Height Maps (CHM). Source imagery for CHM © 2016 Maxar. Accessed 18 to 23 December 2026 from https://registry.opendata.aws/dataforgood-fb-forests/.
 * License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-* Changes: reprojected to the tallest height under each 1 m sample (`canopy_detail`), and reduced to the mean height under each 30 m sample (`canopy_background`).
+* Changes: reprojected to the tallest height under each 1 m sample (`canopy_detail`), and reduced to the mean height under each 30 m sample (`canopy_background`). Trees above the tree line are taken out at Zermatt (2500 m), Grands Montets (2400 m) and Gemsstock (2200 m).
 
 ## Elevation: U.S. Geological Survey
 
-* Files: `terrain_background.*`, and these lidar surveys in `terrain_detail.*`:
+* Files: `terrain_background.*` (but for the resorts in the Alps), and these lidar surveys in `terrain_detail.*`:
   * Crystal Mountain: Eastern Cascades 2019 (part of it)
   * Stevens Pass: Central Wildfire 2022, King County 2021 and Eastern Cascades 2019 (all of it)
   * Snoqualmie Pass: Central Wildfire 2022, King County 2021 and Eastern Cascades 2019 (all of it)
@@ -66,6 +66,23 @@ The files in each resort's directory (e.g. `crystal_mountain/`) are made by `cra
 * Accessed 20 and 21 December 2026.
 * Changes: reprojected from Canada Atlas Lambert (EPSG:3979) onto the game's 1 m grid; MRDEM interpolated on a smooth (Catmull-Rom) surface.
 
+## Elevation: Federal Office of Topography swisstopo
+
+* Files: `terrain_detail.*` of Zermatt and Gemsstock, and `terrain_background.*` of those and Grands Montets
+* Source: Federal Office of Topography swisstopo. Free to use, also commercially, if the source is named: https://www.swisstopo.admin.ch/en/conditions-geodata
+* swissALTI3D, 0.5 m, 2024 (Zermatt, up to the Italian border) and 2019 (Gemsstock): https://www.swisstopo.admin.ch/en/height-model-swissalti3d
+* swissALTIRegio, 10 m (the rest of Zermatt's `terrain_detail.*`, and `terrain_background.*`), which swisstopo makes from its own model and those of the countries around Switzerland: https://www.swisstopo.admin.ch/en/height-model-swissaltiregio
+* Accessed 23 December 2026.
+* Changes: reprojected from the Swiss map grid (EPSG:2056) onto the game's 1 m and 30 m grids.
+
+## Elevation: Institut national de l'information géographique et forestière (IGN)
+
+* Files: Grands Montets' `terrain_detail.*`
+* IGN, LiDAR HD, bare ground (MNT), 0.5 m: https://www.data.gouv.fr/datasets/mnt-lidar-hd
+* License: Licence Ouverte / Open Licence 2.0 (Etalab), https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+* Accessed 23 December 2026.
+* Changes: reprojected from Lambert 93 (EPSG:2154) onto the game's 1 m grid.
+
 ## Not credited yet: Pierce County lidar
 
-The rest of Crystal Mountain's `terrain_detail.*` is made from Pierce County's 2026 and 2011 lidar surveys, and `crystal-pierce-2026.zip` is the 2026 survey itself. Their terms aren't settled (see `TODO.md`).
+The rest of Crystal Mountain's `terrain_detail.*` is made from Pierce County's 2026 and 2011 lidar surveys, its `canopy_detail.*` (tree heights) from the 2026 survey's point cloud, and `crystal-pierce-2026.zip` is that survey's ground heights as downloaded. Their terms aren't settled (see `TODO.md`).

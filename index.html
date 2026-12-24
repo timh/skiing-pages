@@ -6,9 +6,9 @@
     <title>Skiing</title>
     
 <script type="module">
-import init, * as bindings from './skiing-2242a2158cc00f80.js';
+import init, * as bindings from './skiing-1c960fec6de190c5.js';
 
-const wasm = await init({ module_or_path: './skiing-c8390fa31bb33ff6_bg.wasm' });
+const wasm = await init({ module_or_path: './skiing-fb05f8b83d290ca4_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -22,7 +22,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
         #game { display: block; width: 100%; height: 100%; }
         #message { position: absolute; inset: 0; display: grid; place-items: center; color: white; font: 24px sans-serif; pointer-events: none; }
     </style>
-<link rel="modulepreload" href="./skiing-2242a2158cc00f80.js" crossorigin="anonymous" integrity="sha384-cet4eQzCZ6OYMuWFKmr0o7+9RntW3BQ/b87K2T5lmiYuMYqzm1cGB7+bADTqMM0u"><link rel="preload" href="./skiing-c8390fa31bb33ff6_bg.wasm" crossorigin="anonymous" integrity="sha384-4a14en1cEYgpLv6hZKge0U9hLPGfteDd4TqvR2x/V/9IZ01TaLh+Fd8sTaId8JES" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./skiing-1c960fec6de190c5.js" crossorigin="anonymous" integrity="sha384-88xsh8n6l4hyAtg43peKbqZlOIw/1rSgKU2Px1d2UCFkXfDEcBWFd9V0Ui4FGZ5D"><link rel="preload" href="./skiing-fb05f8b83d290ca4_bg.wasm" crossorigin="anonymous" integrity="sha384-A3QrrVmrpajZZVwvhuIVykf6HUPS3LsIBh43u7mVzHFCxRKmrh6Ka6ypbSYzE6RQ" as="fetch" type="application/wasm"></head>
 <body>
     <canvas id="game"></canvas>
     <div id="message">Loading…</div>
